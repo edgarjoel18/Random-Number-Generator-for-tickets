@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Secrets and local config — never commit
+.env
+.env.local
+*/.env
+*/.env.local
+
+# Build output. Render runs `npm run build`, so committing dist/ only creates
+# merge conflicts and lets a stale build mask a broken source tree.
+dist/
+
+# Expo
+.expo/
+*/.expo/
+*/dist/
+*/web-build/
+# Generated native projects — recreated by `npx expo prebuild`
+ios/
+android/
+*/ios/
+*/android/
+
+# Editor / OS
+.history/
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# Assistant tooling — kept out of the repo
+.claude/
+CLAUDE.md
+AGENTS.md

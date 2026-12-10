@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Numbers",
+    "slug": "numbers",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.edgardev10.numbers"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-web-browser"
+    ],
+    "scheme": [
+      "numbers",
+      "com.googleusercontent.apps.82542875874-oo51ldoe758kk2bouhlg9bik9pg923v8"
+    ],
+    "owner": "edgardev10",
+    "extra": {
+      "eas": {
+        "projectId": "34b83bdd-6d9a-4f2e-bcfb-300c9e5ceb42"
+      }
+    }
+  }
+}
