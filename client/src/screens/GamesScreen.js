@@ -36,7 +36,7 @@ export function GamesScreen({ navigation }) {
       ListHeaderComponent={
         <View style={styles.header}>
           <Text style={styles.eyebrow}>Daily draw</Text>
-          <Text style={styles.title}>Numbers</Text>
+          <Text style={styles.title}>NumGen</Text>
           <Text style={styles.date}>{pacificLongDate()} · Pacific</Text>
 
           {/* Which account is signed in matters here: sessions belong to a

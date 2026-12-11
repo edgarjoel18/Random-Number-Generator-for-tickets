@@ -20,7 +20,7 @@ export function SignInScreen() {
     <SafeAreaView style={styles.screen}>
       <View style={styles.center}>
         <Text style={styles.eyebrow}>Daily draw</Text>
-        <Text style={styles.title}>Numbers</Text>
+        <Text style={styles.title}>NumGen</Text>
         <Text style={styles.blurb}>
           Sign in so your draw stays yours — the same numbers all day, on any device.
         </Text>

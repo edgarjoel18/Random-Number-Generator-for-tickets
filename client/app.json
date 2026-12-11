@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Numbers",
+    "name": "NumGen",
     "slug": "numbers",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -8,7 +8,10 @@
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.edgardev10.numbers"
+      "bundleIdentifier": "com.edgardev10.numbers",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
