@@ -21,7 +21,7 @@ const MAX_TICKETS = 20;
  * is one entry, and the valid-games list stays derived from it instead of
  * being a second list to keep in step.
  */
-const GENERATORS: Record<GameId, (random: Random) => Ticket> = {
+const GENERATORS: Record<GameId, (random: Random, allowDuplicates: boolean) => Ticket> = {
   powerb: powerB,
   megamill: megaMill,
   superlot: superLot,
@@ -85,10 +85,14 @@ function drawFor(session: {
 
   return Array.from({ length: session.tickets }, (_, i) => {
     const ticketNumber = i + 1;
+    // Alternating, derived from the ticket rather than from a toggle carried
+    // between iterations: like the seed below, a ticket's mode then follows
+    // from which ticket it is, whatever order they are drawn in.
+    const allowDuplicates = ticketNumber % 2 === 1;
     const rng = seededRandom(
       seedLabel(session.draw_date, session.game, session.player_id, session.id, ticketNumber),
     );
-    return { ticketNumber, numbers: generate(rng) };
+    return { ticketNumber, numbers: generate(rng, allowDuplicates) };
   });
 }
 
